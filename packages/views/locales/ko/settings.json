@@ -1180,6 +1180,7 @@
     "webhook_setup_title": "Finish setup in your provider",
     "webhook_setup_description": "아래 URL과 시크릿을 사용해 저장소 또는 조직에 Webhook을 추가하세요. Forgejo/Gitea: Gitea 형식을 선택하고 Pull Request(및 Commit Status) 이벤트를 활성화하세요. GitLab: 시크릿을 토큰에 붙여넣고 Merge request 및 Pipeline 이벤트를 활성화하세요.",
     "webhook_url_label": "Webhook URL",
+    "webhook_url_public_hint": "MULTICA_PUBLIC_URL is not set on this server, so webhook URLs are built from your current browser address. Make sure your Git instance can reach Multica at that address \u2014 otherwise set MULTICA_PUBLIC_URL and reconnect.",
     "webhook_secret_label": "Webhook secret",
     "webhook_secret_warning": "Copy the secret now. It is shown only once and cannot be retrieved later.",
     "copy": "Copy",

@@ -1180,6 +1180,7 @@
     "webhook_setup_title": "Finish setup in your provider",
     "webhook_setup_description": "以下の URL とシークレットを使用して、リポジトリまたは組織に Webhook を追加してください。Forgejo/Gitea：Gitea 形式を選択し、Pull Request（および Commit Status）イベントを有効にしてください。GitLab：シークレットをトークン欄に貼り付け、Merge request と Pipeline イベントを有効にしてください。",
     "webhook_url_label": "Webhook URL",
+    "webhook_url_public_hint": "MULTICA_PUBLIC_URL is not set on this server, so webhook URLs are built from your current browser address. Make sure your Git instance can reach Multica at that address \u2014 otherwise set MULTICA_PUBLIC_URL and reconnect.",
     "webhook_secret_label": "Webhook secret",
     "webhook_secret_warning": "Copy the secret now. It is shown only once and cannot be retrieved later.",
     "copy": "Copy",
