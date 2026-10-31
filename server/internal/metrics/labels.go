@@ -169,6 +169,7 @@ var (
 		"zeroclaw":      "zeroclaw",
 		"museapp":       "museapp",
 		"zcode":         "zcode",
+		"jev":           "jev",
 		"multica_agent": "multica_agent",
 		"openclaw":      "openclaw",
 		"opencode":      "opencode",

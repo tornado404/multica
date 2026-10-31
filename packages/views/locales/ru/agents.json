@@ -299,7 +299,8 @@
     "discard_dialog_title": "Отменить несохранённые изменения?",
     "discard_dialog_description": "В этой вкладке есть несохранённые изменения. Если вы уйдёте сейчас, они будут потеряны.",
     "discard_keep": "Продолжить редактирование",
-    "discard_confirm": "Отменить изменения"
+    "discard_confirm": "Отменить изменения",
+    "jev_questions": "Вопросы Jev"
   },
   "creation_studio": {
     "title": "Создание агента",
@@ -831,6 +832,19 @@
       "account_for": "Аккаунт для {{app}}",
       "connect_hint": "Нет нужного приложения? Подключите аккаунт в настройках.",
       "available_personal": "Ваш аккаунт"
+    },
+    "jev_questions": {
+      "questions_label": "Вопросы",
+      "placeholder": "{\"next_action\": {\"type\": \"choice\", \"instructions\": \"What should happen next?\", \"criteria\": {\"observe\": \"No action needed yet\", \"advance\": \"Move to the next stage\"}}}",
+      "invalid_json": "Некорректный JSON",
+      "state_hint": "Текст постановки задачи передаётся Jev как state; каждый вопрос оценивается по нему.",
+      "saved_toast": "Вопросы Jev сохранены",
+      "save_failed_toast": "Не удалось сохранить вопросы Jev",
+      "escalation_label": "Агент эскалации для изображений",
+      "escalation_unset": "Не настроено",
+      "escalation_hint": "Задачи с изображениями отменяют оценку jev и переназначаются этому агенту через упоминание; jev никогда не получает изображения.",
+      "escalation_clear": "Очистить",
+      "escalation_missing": "Настроенный агент больше не существует или недоступен."
     }
   },
   "char_counter": {

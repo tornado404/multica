@@ -273,7 +273,8 @@
     "discard_dialog_title": "Descartar alterações não salvas?",
     "discard_dialog_description": "Você tem alterações não salvas nesta aba. Sair agora vai descartá-las.",
     "discard_keep": "Continuar editando",
-    "discard_confirm": "Descartar alterações"
+    "discard_confirm": "Descartar alterações",
+    "jev_questions": "Perguntas do Jev"
   },
   "creation_studio": {
     "title": "Criar um agente",
@@ -785,6 +786,19 @@
       "account_for": "Conta para {{app}}",
       "connect_hint": "Conecte outra conta em Configurações se você não vir o app de que precisa.",
       "available_personal": "Sua conta"
+    },
+    "jev_questions": {
+      "questions_label": "Perguntas",
+      "placeholder": "{\"next_action\": {\"type\": \"choice\", \"instructions\": \"What should happen next?\", \"criteria\": {\"observe\": \"No action needed yet\", \"advance\": \"Move to the next stage\"}}}",
+      "invalid_json": "JSON inválido",
+      "state_hint": "O texto de despacho da tarefa é enviado ao Jev como state; cada pergunta é julgada sobre ele.",
+      "saved_toast": "Perguntas do Jev salvas",
+      "save_failed_toast": "Falha ao salvar perguntas do Jev",
+      "escalation_label": "Agente de escalonamento para imagens",
+      "escalation_unset": "Não configurado",
+      "escalation_hint": "Tarefas com imagens cancelam o julgamento jev e são reatribuídas a este agente por menção; jev nunca recebe dados de imagem.",
+      "escalation_clear": "Limpar",
+      "escalation_missing": "O agente configurado não existe mais ou está indisponível."
     }
   },
   "char_counter": {

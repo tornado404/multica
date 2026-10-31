@@ -248,7 +248,8 @@
     "discard_dialog_description": "Hay cambios sin guardar en esta pestaña. Si sales ahora, se descartarán.",
     "discard_keep": "Seguir editando",
     "discard_confirm": "Descartar cambios",
-    "qoder_agent": "Qoder Cloud Agents"
+    "qoder_agent": "Qoder Cloud Agents",
+    "jev_questions": "Preguntas de Jev"
   },
   "creation_studio": {
     "title": "Crear un agente",
@@ -760,6 +761,19 @@
       "account_for": "Cuenta de {{app}}",
       "connect_hint": "¿No encuentras la app que necesitas? Conecta una cuenta en Ajustes.",
       "available_personal": "Tu cuenta"
+    },
+    "jev_questions": {
+      "questions_label": "Preguntas",
+      "placeholder": "{\"next_action\": {\"type\": \"choice\", \"instructions\": \"What should happen next?\", \"criteria\": {\"observe\": \"No action needed yet\", \"advance\": \"Move to the next stage\"}}}",
+      "invalid_json": "JSON no válido",
+      "state_hint": "El texto de envío de la tarea se envía a Jev como state; cada pregunta se evalúa sobre él.",
+      "saved_toast": "Preguntas de Jev guardadas",
+      "save_failed_toast": "Error al guardar las preguntas de Jev",
+      "escalation_label": "Agente de escalación para imágenes",
+      "escalation_unset": "No configurado",
+      "escalation_hint": "Las tareas con imágenes cancelan el juicio de jev y se reasignan a este agente mediante mención; jev nunca recibe datos de imagen.",
+      "escalation_clear": "Limpiar",
+      "escalation_missing": "El agente configurado ya no existe o no está disponible."
     }
   },
   "char_counter": {
