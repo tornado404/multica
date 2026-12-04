@@ -3,6 +3,9 @@ export type RuntimeExemption = {
   // A key in server/internal/featureflags/keys.go that defaults to off.
   // AGENTS.md keeps features behind such a flag out of the public docs.
   flag?: string;
+  // False when the runtime registers unconditionally without a
+  // MULTICA_<ID>_PATH or MULTICA_<ID>_ENDPOINT variable (e.g. HTTP-only jev).
+  hasEnvPrefix?: boolean;
 };
 
 // Runtimes the daemon registers that the docs deliberately leave out, keyed by
@@ -13,5 +16,9 @@ export const undocumentedRuntimes: Record<string, RuntimeExemption> = {
   museapp: {
     reason:
       "Muse app remote receptionist (#9155). Whether it is publicly documented awaits a product decision.",
+  },
+  jev: {
+    reason: "Fork-specific TypeSafe System One judgment runtime.",
+    hasEnvPrefix: false,
   },
 };

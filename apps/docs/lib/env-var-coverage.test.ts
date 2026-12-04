@@ -203,9 +203,9 @@ describe("environment variables docs", () => {
     const offFlags = defaultOffFlags(readRepoFile(sources.flags));
     const known = new Set(prefixes.map((p) => p.name));
     const stale: string[] = [];
-    for (const [prefix, { reason, flag }] of Object.entries(undocumentedPrefixes)) {
+    for (const [prefix, { reason, flag, hasEnvPrefix }] of Object.entries(undocumentedPrefixes)) {
       if (!reason.trim()) stale.push(`${prefix}: exemption needs a reason`);
-      if (!known.has(prefix)) {
+      if (hasEnvPrefix !== false && !known.has(prefix)) {
         stale.push(`${prefix}: no longer declared by the daemon; remove the exemption`);
       }
       if (flag !== undefined && !offFlags.has(flag)) {
