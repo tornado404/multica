@@ -1210,6 +1210,7 @@
     "webhook_setup_title": "Завершите настройку у своего провайдера",
     "webhook_setup_description": "Добавьте вебхук в репозиторий или организацию с указанными ниже URL и секретом. Forgejo/Gitea: выберите формат Gitea и события Pull Request (и Commit Status). GitLab: вставьте секрет в качестве токена и включите события Merge request и Pipeline.",
     "webhook_url_label": "URL вебхука",
+    "webhook_url_public_hint": "Переменная MULTICA_PUBLIC_URL не задана на этом сервере, поэтому URL вебхука сформирован из текущего адреса в браузере. Убедитесь, что ваш Git-сервер может обращаться к Multica по этому адресу — иначе задайте MULTICA_PUBLIC_URL и переподключите.",
     "webhook_secret_label": "Секрет вебхука",
     "webhook_secret_warning": "Скопируйте секрет сейчас. Он показывается только один раз и не может быть получен позже.",
     "copy": "Копировать",

@@ -1190,6 +1190,7 @@
     "webhook_setup_title": "Terminez la configuration chez votre fournisseur",
     "webhook_setup_description": "Ajoutez un webhook sur votre dépôt ou votre organisation avec l'URL et le secret ci-dessous. Forgejo/Gitea : choisissez le format Gitea et les événements Pull Request (et Commit Status). GitLab : collez le secret comme jeton et activez les événements Merge request et Pipeline.",
     "webhook_url_label": "URL du webhook",
+    "webhook_url_public_hint": "MULTICA_PUBLIC_URL n'est pas défini sur ce serveur, les URL du webhook sont donc construites à partir de l'adresse actuelle de votre navigateur. Assurez-vous que votre instance Git peut joindre Multica à cette adresse — sinon définissez MULTICA_PUBLIC_URL et reconnectez.",
     "webhook_secret_label": "Secret du webhook",
     "webhook_secret_warning": "Copiez le secret maintenant. Il n'est affiché qu'une seule fois et ne pourra pas être récupéré ensuite.",
     "copy": "Copier",

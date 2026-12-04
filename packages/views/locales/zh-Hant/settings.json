@@ -1180,6 +1180,7 @@
     "webhook_setup_title": "在程式碼託管中完成設定",
     "webhook_setup_description": "在你的儲存庫或組織中使用下方的 URL 與密鑰新增 Webhook。Forgejo/Gitea：選擇 Gitea 格式，並勾選 Pull Request（及 Commit Status）事件。GitLab：將密鑰貼入 token，並啟用 Merge request 與 Pipeline 事件。",
     "webhook_url_label": "Webhook 地址",
+    "webhook_url_public_hint": "伺服器端未設定 MULTICA_PUBLIC_URL，Webhook 地址是根據目前瀏覽器位址拼接出來的。請確保 Git 實例能透過該位址存取 Multica，否則請設定 MULTICA_PUBLIC_URL 後重新連線。",
     "webhook_secret_label": "Webhook 金鑰",
     "webhook_secret_warning": "請立即複製金鑰。它只顯示一次，之後無法再次獲取。",
     "copy": "複製",
