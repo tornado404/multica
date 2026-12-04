@@ -2658,7 +2658,7 @@ func (d *Daemon) probeBuiltinRuntime(ctx context.Context, name string, entry Age
 	// probe loop (which runs `--version` on a binary this provider has none
 	// of) out of its path.
 	if name == "jev" {
-		return "v1", "", builtinProbeOK
+		return builtinProbeResult{version: "v1", verdict: builtinProbeOK}
 	}
 probeLoop:
 	for attempts < runtimeVersionProbeAttempts {
