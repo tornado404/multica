@@ -167,12 +167,14 @@ if [[ "$RESUME" -eq 1 ]]; then
     notify "Multica resume 受阻" "rebase 仍未完成；解决并 git rebase --continue 后再 --resume"
     die "rebase still in progress — resolve, 'git rebase --continue' until done, then rerun --resume"
   fi
-  if ! bash scripts/sync-upstream.sh --skip-rebase --skip-tests --skip-cli --skip-desktop; then
+  ATTEMPT="$(state_get LAST_SYNC_ATTEMPT_TAG)"
+  [[ -n "$ATTEMPT" ]] || ATTEMPT="$(latest_upstream_tag)"
+  sync_args=(--skip-rebase --skip-tests --skip-cli --skip-desktop)
+  [[ -n "$ATTEMPT" ]] && sync_args+=(--base "$ATTEMPT")
+  if ! bash scripts/sync-upstream.sh "${sync_args[@]}"; then
     notify "Multica resume 失败" "sync 检查未通过，见 $STATE_DIR/update.log"
     die "sync-upstream.sh --skip-rebase failed"
   fi
-  ATTEMPT="$(state_get LAST_SYNC_ATTEMPT_TAG)"
-  [[ -n "$ATTEMPT" ]] || ATTEMPT="$(latest_upstream_tag)"
   deploy_current_head "${ATTEMPT:-unknown}"
   exit 0
 fi
